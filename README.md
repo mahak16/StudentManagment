@@ -64,3 +64,13 @@ EduManage helps manage student records in a clean and structured way. The app fe
 - **Data:** Dummy JSON API  
 
 ---
+## Screenshots
+
+### Dashboard
+![Dashboard Screenshot](studentManagment/src/assets/DashBoard.png)
+
+### Student List
+![Student List Screenshot](studentManagment/src/assets/StudentList.png)
+
+### New Student 
+![New Student form Screenshot](studentManagment/src/assets/newStudent.png)

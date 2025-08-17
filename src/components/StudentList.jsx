@@ -72,7 +72,7 @@ export default function StudentList() {
                 
                 <th className="py-3 px-6 text-left">ID</th>
                 <th className="py-3 px-6 text-left">Student</th>
-                <th className="py-3 px-6 text-left">Course</th>
+                <th className="py-3 px-6 text-left">Department</th>
                 <th className="py-3 px-6 text-left">Status</th>
               </tr>
             </thead>
